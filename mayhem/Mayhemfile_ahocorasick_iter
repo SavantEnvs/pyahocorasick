@@ -1,0 +1,11 @@
+project: savantenvs/pyahocorasick
+target: ahocorasick_iter
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ahocorasick_iter/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/build/ahocorasick_iter
+    libfuzzer: true
+    timeout: 10

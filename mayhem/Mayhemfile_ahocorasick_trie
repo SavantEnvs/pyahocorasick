@@ -1,0 +1,11 @@
+project: savantenvs/pyahocorasick
+target: ahocorasick_trie
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ahocorasick_trie/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/build/ahocorasick_trie
+    libfuzzer: true
+    timeout: 10

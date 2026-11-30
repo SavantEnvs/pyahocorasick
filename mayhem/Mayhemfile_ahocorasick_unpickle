@@ -1,0 +1,11 @@
+project: savantenvs/pyahocorasick
+target: ahocorasick_unpickle
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ahocorasick_unpickle/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/build/ahocorasick_unpickle
+    libfuzzer: true
+    timeout: 10
